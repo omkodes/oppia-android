@@ -217,6 +217,6 @@ class NumberWithUnitsTokenSubjectTest {
     val exception = assertThrows(AssertionError::class.java) {
       NumberWithUnitsTokenSubject.assertThat(token).isUnitWithRawValueThat()
     }
-    assertThat(exception).hasMessageThat().contains("Unit")
+    assertThat(exception).hasMessageThat().contains("Token\$Unit")
   }
 }
